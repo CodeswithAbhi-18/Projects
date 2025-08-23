@@ -13,6 +13,9 @@ Instead of using a fixed shift, the letter sequence is randomized based on a 5 d
 - Supports both uppercase and lowercase letters and symbols as well 
 
 ## Example
-- Enter the Seed (10000-99999)
-- Encryption or Decryption (e/d)?
-- 
+- Seed must be from 10,000 to 99,999 only
+- Enter the seed: 92302
+- Enter the key : 32
+- Encrypted: Hello Everyone
+- Decrypted: ^[!!p[A[CGpl[
+ 
