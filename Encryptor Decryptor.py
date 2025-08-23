@@ -74,7 +74,7 @@ if user_input == 'e':
 elif user_input == 'd':
     print()
     print("Key must be from 1- 89 only")
-    key = int(input("Enter the key (1-26):"))
+    key = int(input("Enter the key (1-89):"))
     if key < 1:
         print("Key not applicable")
         exit(0)
